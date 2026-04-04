@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Face Pin Bowling</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>10-Pin Face Bowling</h1>
+      <p>
+        Click the lane to choose throw position, click the angle dial for direction,
+        and click the speed bar for power.
+      </p>
+
+      <section class="layout">
+        <canvas id="game" width="900" height="550" aria-label="Bowling lane"></canvas>
+
+        <aside class="panel">
+          <label class="control">
+            Face image for pins
+            <input id="faceUpload" type="file" accept="image/*" />
+          </label>
+
+          <canvas id="angleDial" width="180" height="180" aria-label="Angle control"></canvas>
+          <canvas id="speedBar" width="180" height="70" aria-label="Speed control"></canvas>
+
+          <button id="rollBtn">Roll Ball</button>
+          <button id="resetBtn">Reset Frame</button>
+
+          <div id="status"></div>
+          <div class="legend">
+            <span><b>Frames:</b> 10</span>
+            <span><b>Scoring:</b> simple pin count per frame</span>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="main.js"></script>
+  </body>
+</html>

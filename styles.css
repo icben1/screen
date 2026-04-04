@@ -1,0 +1,53 @@
+:root {
+  font-family: Inter, system-ui, Arial, sans-serif;
+  color: #111827;
+}
+body {
+  margin: 0;
+  background: #f3f4f6;
+}
+main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 220px;
+  gap: 1rem;
+}
+canvas#game {
+  width: 100%;
+  height: auto;
+  border: 2px solid #6b7280;
+  background: linear-gradient(#d6b27b, #c9975f);
+}
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+.control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+button {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #374151;
+  background: white;
+  cursor: pointer;
+}
+#status {
+  font-size: 0.95rem;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  padding: 0.5rem;
+  min-height: 5rem;
+}
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
