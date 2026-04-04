@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pin Knockdown</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>Pin Knockdown</h1>
+        <p>Click and drag from the launcher to throw the ball and knock down all pins.</p>
+      </header>
+
+      <section class="controls">
+        <label for="pinImageInput">Pin image:</label>
+        <input id="pinImageInput" type="file" accept="image/*" />
+        <button id="restoreDefault" type="button">Use default pins</button>
+        <button id="resetRound" type="button">Reset round</button>
+      </section>
+
+      <section class="hud">
+        <p><strong>Score:</strong> <span id="score">0</span></p>
+        <p><strong>Balls left:</strong> <span id="ballsLeft">5</span></p>
+        <p id="status">Knock down all the pins!</p>
+      </section>
+
+      <canvas id="gameCanvas" width="900" height="540" aria-label="Pin Knockdown game"></canvas>
+    </main>
+
+    <script src="game.js"></script>
+  </body>
+</html>
